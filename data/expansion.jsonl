@@ -1,0 +1,302 @@
+{"w":"hypothesis","lv":"六级/考研","pos":"n.","cn":"假设;假说","t":"学术","ph":["form a hypothesis 提出假设","test a hypothesis 检验假设"],"syn":"assumption; premise","conf":"thesis 论文;论点"}
+{"w":"premise","lv":"六级/考研","pos":"n.","cn":"前提","t":"学术","ph":["on the premise that 在……前提下","a false premise 错误前提"]}
+{"w":"assumption","lv":"四级/六级","pos":"n.","cn":"假设;想当然","t":"学术","ph":["make an assumption 作出假设","challenge a common assumption 挑战普遍假设"],"conf":"presumption 推定;放肆"}
+{"w":"assertion","lv":"六级/考研","pos":"n.","cn":"断言;主张","t":"学术","ph":["a bold assertion 大胆断言","support an assertion 支撑主张"]}
+{"w":"contention","lv":"考研","pos":"n.","cn":"论点;争论","t":"学术","ph":["the author's contention 作者的论点","a point of contention 争议点"]}
+{"w":"implication","lv":"四级/六级","pos":"n.","cn":"含义;影响;暗含","t":"学术","ph":["far-reaching implications 深远影响","by implication 含蓄地"]}
+{"w":"inference","lv":"六级","pos":"n.","cn":"推断;推论","t":"学术","ph":["draw an inference 作出推断","a valid inference 有效推断"]}
+{"w":"empirical","lv":"考研","pos":"a.","cn":"经验的;实证的","t":"学术","ph":["empirical evidence 实证证据","empirical research 实证研究"]}
+{"w":"theoretical","lv":"四级/六级","pos":"a.","cn":"理论的","t":"学术","ph":["a theoretical framework 理论框架","incorporate theoretical principles 融入理论原理"]}
+{"w":"conceptual","lv":"六级/考研","pos":"a.","cn":"概念的","t":"学术","ph":["a conceptual framework 概念框架","conceptual clarity 概念清晰"]}
+{"w":"methodology","lv":"考研","pos":"n.","cn":"方法论;研究方法","t":"学术","ph":["research methodology 研究方法","a flawed methodology 有缺陷的方法"]}
+{"w":"paradigm","lv":"考研","pos":"n.","cn":"范式;典范","t":"学术","ph":["a paradigm shift 范式转变"]}
+{"w":"framework","lv":"四级/六级","pos":"n.","cn":"框架;体系","t":"学术","ph":["within the framework of 在……框架内","a legal framework 法律框架"]}
+{"w":"criterion","lv":"六级/考研","pos":"n.","cn":"标准;准则（复 criteria）","t":"学术","ph":["meet the criteria 符合标准","the sole criterion 唯一标准"]}
+{"w":"validity","lv":"六级/考研","pos":"n.","cn":"有效性;正当性","t":"学术","ph":["the validity of the study 研究的有效性","question the validity 质疑有效性"]}
+{"w":"reliability","lv":"四级/六级","pos":"n.","cn":"可靠性","t":"学术","ph":["the reliability of data 数据的可靠性","ensure reliability 确保可靠"]}
+{"w":"objectivity","lv":"考研","pos":"n.","cn":"客观性","t":"学术","ph":["maintain objectivity 保持客观"]}
+{"w":"plausible","lv":"六级/考研","pos":"a.","cn":"看似合理的;可信的","t":"学术","ph":["a plausible explanation 看似合理的解释","plausible but unproven 合理但未经证实"],"conf":"possible 可能的;probable 很可能的"}
+{"w":"coherent","lv":"六级/考研","pos":"a.","cn":"连贯的;一致的","t":"学术","ph":["a coherent argument 连贯的论证","coherent with 与……一致"]}
+{"w":"rigorous","lv":"六级/考研","pos":"a.","cn":"严谨的;严格的","t":"学术","ph":["rigorous analysis 严谨分析","rigorous standards 严格标准"]}
+{"w":"scrutinize","lv":"考研","pos":"vt.","cn":"仔细审查","t":"学术","ph":["scrutinize the evidence 细查证据","be closely scrutinized 受到严格审查"]}
+{"w":"substantiate","lv":"考研","pos":"vt.","cn":"证实;使有根据","t":"学术","ph":["substantiate a claim 证实主张","substantiate with data 用数据佐证"]}
+{"w":"corroborate","lv":"考研","pos":"vt.","cn":"印证;确证","t":"学术","ph":["corroborate the findings 印证结论","corroborating evidence 佐证"]}
+{"w":"refute","lv":"六级/考研","pos":"vt.","cn":"驳斥;反驳","t":"学术","ph":["refute an argument 驳斥论点","be refuted by evidence 被证据推翻"]}
+{"w":"contradict","lv":"四级/六级","pos":"vt.","cn":"与……矛盾;反驳","t":"学术","ph":["contradict the findings 与结论矛盾","contradict oneself 自相矛盾"]}
+{"w":"dispute","lv":"四级/六级","pos":"vt./n.","cn":"质疑;争端","t":"学术","ph":["be widely disputed 广受争议","beyond dispute 无可争辩"]}
+{"w":"contend","lv":"六级/考研","pos":"vt./vi.","cn":"主张;竞争","t":"学术","ph":["contend that 主张……","contend with 应对;与……竞争"]}
+{"w":"posit","lv":"考研","pos":"vt.","cn":"假定;设想","t":"学术","ph":["posit a link between 假定……之间存在联系"]}
+{"w":"delineate","lv":"考研","pos":"vt.","cn":"勾勒;界定","t":"学术","ph":["delineate the boundaries 界定边界","clearly delineated 界限分明"]}
+{"w":"elucidate","lv":"考研","pos":"vt.","cn":"阐明;解释清楚","t":"学术","ph":["elucidate the mechanism 阐明机制","to elucidate 具体而言"]}
+{"w":"exemplify","lv":"考研","pos":"vt.","cn":"例证;是……的典型","t":"学术","ph":["exemplify the trend 体现这一趋势","the exemplary figure 典范人物"]}
+{"w":"underpin","lv":"考研","pos":"vt.","cn":"支撑;构成基础","t":"学术","ph":["underpin the argument 支撑论点","be underpinned by 以……为基础"]}
+{"w":"derive","lv":"四级/六级","pos":"vt./vi.","cn":"获得;源于","t":"学术","ph":["derive from 源于","derive benefit from 从……获益"]}
+{"w":"attribute","lv":"四级/六级","pos":"vt.","cn":"把……归因于","t":"学术","ph":["attribute A to B 把A归因于B","be attributed to 归因于"]}
+{"w":"consensus","lv":"六级","pos":"n.","cn":"共识","t":"学术","ph":["reach a consensus 达成共识","a growing consensus 日益增长的共识"]}
+{"w":"innovative","lv":"四级/六级","pos":"a.","cn":"创新的","t":"科技","ph":["innovative approaches 创新方法","grassroots innovation 基层创新"]}
+{"w":"breakthrough","lv":"四级/六级","pos":"n.","cn":"突破","t":"科技","ph":["make a breakthrough 取得突破","a technological breakthrough 技术突破"]}
+{"w":"obsolete","lv":"六级/考研","pos":"a.","cn":"过时的;被淘汰的","t":"科技","ph":["become obsolete 被淘汰","obsolete technology 过时技术"]}
+{"w":"automation","lv":"六级","pos":"n.","cn":"自动化","t":"科技","ph":["by automating repetitive tasks 通过自动化重复任务"]}
+{"w":"algorithm","lv":"考研","pos":"n.","cn":"算法","t":"科技","ph":["algorithmic shortcuts 算法捷径","an algorithm-driven system 算法驱动的系统"]}
+{"w":"proliferation","lv":"考研","pos":"n.","cn":"激增;扩散","t":"科技","ph":["the proliferation of misinformation 错误信息的扩散","rapid proliferation 快速增长"]}
+{"w":"scalability","lv":"考研","pos":"n.","cn":"可扩展性","t":"科技","ph":["unprecedented scalability 前所未有的可扩展性"]}
+{"w":"surveillance","lv":"六级/考研","pos":"n.","cn":"监控;监视","t":"科技","ph":["mass surveillance 大规模监控","under surveillance 处于监控之下"]}
+{"w":"encryption","lv":"考研","pos":"n.","cn":"加密","t":"科技","ph":["data encryption 数据加密"]}
+{"w":"cybersecurity","lv":"考研","pos":"n.","cn":"网络安全","t":"科技","ph":["a cybersecurity threat 网络安全威胁"]}
+{"w":"biometric","lv":"考研","pos":"a.","cn":"生物识别的","t":"科技","ph":["biometric data 生物识别数据"]}
+{"w":"autonomous","lv":"六级/考研","pos":"a.","cn":"自主的;自动驾驶的","t":"科技","ph":["autonomous vehicles 自动驾驶汽车","autonomous learning 自主学习"]}
+{"w":"disruptive","lv":"考研","pos":"a.","cn":"颠覆性的","t":"科技","ph":["disruptive innovation 颠覆式创新","truly disruptive work 真正颠覆性的成果"]}
+{"w":"prototype","lv":"六级","pos":"n.","cn":"原型;样机","t":"科技","ph":["a working prototype 可运行的原型"]}
+{"w":"patent","lv":"六级","pos":"n./vt.","cn":"专利;取得专利","t":"科技","ph":["file a patent 申请专利","patent infringement 专利侵权"]}
+{"w":"infrastructure","lv":"四级/六级","pos":"n.","cn":"基础设施","t":"科技","ph":["upgrade infrastructure 升级基础设施","digital infrastructure 数字基础设施"]}
+{"w":"embed","lv":"六级/考研","pos":"vt.","cn":"嵌入;使深植","t":"科技","ph":["be embedded in 嵌入;根植于","deeply embedded 根深蒂固的"]}
+{"w":"integrate","lv":"四级/六级","pos":"vt./vi.","cn":"整合;融入","t":"科技","ph":["integrate A into B 把A融入B","integrated circuits 集成电路"]}
+{"w":"optimize","lv":"四级/六级","pos":"vt.","cn":"优化;充分利用","t":"科技","ph":["optimize performance 优化性能","optimize resource allocation 优化资源配置"]}
+{"w":"simulate","lv":"六级","pos":"vt.","cn":"模拟;仿真","t":"科技","ph":["simulate real-world conditions 模拟真实条件"]}
+{"w":"immersive","lv":"考研","pos":"a.","cn":"沉浸式的","t":"科技","ph":["an immersive experience 沉浸式体验"]}
+{"w":"ubiquitous","lv":"考研","pos":"a.","cn":"无处不在的","t":"科技","ph":["become ubiquitous in daily life 在日常生活中无处不在"]}
+{"w":"obsolescence","lv":"考研","pos":"n.","cn":"淘汰;废弃","t":"科技","ph":["planned obsolescence 计划性淘汰"]}
+{"w":"augment","lv":"考研","pos":"vt.","cn":"增强;扩大","t":"科技","ph":["augment human capabilities 增强人类能力"]}
+{"w":"harness","lv":"六级/考研","pos":"vt.","cn":"利用;驾驭","t":"科技","ph":["harness the potential of AI 利用AI的潜力","harness the benefits 利用好处"]}
+{"w":"interface","lv":"六级","pos":"n.","cn":"界面;接口","t":"科技","ph":["a user-friendly interface 友好的界面"]}
+{"w":"redundancy","lv":"考研","pos":"n.","cn":"冗余;裁员","t":"科技","ph":["built-in redundancy 内置冗余"]}
+{"w":"recession","lv":"六级","pos":"n.","cn":"经济衰退","t":"经济","ph":["slip into recession 陷入衰退","an economic recession 经济衰退"]}
+{"w":"inflation","lv":"六级","pos":"n.","cn":"通货膨胀","t":"经济","ph":["double-digit inflation 两位数的通胀","curb inflation 抑制通胀"]}
+{"w":"deficit","lv":"六级/考研","pos":"n.","cn":"逆差;赤字","t":"经济","ph":["trade deficit 贸易逆差","budget deficit 预算赤字"]}
+{"w":"surplus","lv":"六级","pos":"n.","cn":"顺差;盈余","t":"经济","ph":["trade surplus 贸易顺差","a surplus of papers 过剩的论文"]}
+{"w":"subsidy","lv":"六级/考研","pos":"n.","cn":"补贴","t":"经济","ph":["government subsidies 政府补贴","subsidies and tax incentives 补贴与税收优惠"]}
+{"w":"tariff","lv":"六级/考研","pos":"n.","cn":"关税","t":"经济","ph":["impose tariffs on 对……加征关税"]}
+{"w":"monopoly","lv":"六级/考研","pos":"n.","cn":"垄断","t":"经济","ph":["break up a monopoly 打破垄断","monopolize knowledge 垄断知识"]}
+{"w":"entrepreneurship","lv":"考研","pos":"n.","cn":"创业精神;企业家精神","t":"经济","ph":["entrepreneurship exemplifies courage 创业体现勇气"]}
+{"w":"stakeholder","lv":"考研","pos":"n.","cn":"利益相关者","t":"经济","ph":["all parties involved 各方利益相关者"]}
+{"w":"revenue","lv":"六级","pos":"n.","cn":"收入;税收","t":"经济","ph":["generate revenue 创造收入"]}
+{"w":"margin","lv":"六级","pos":"n.","cn":"利润率;页边;余地","t":"经济","ph":["profit margins 利润率","compresses profit margins 压缩利润率"]}
+{"w":"liquidity","lv":"考研","pos":"n.","cn":"流动性","t":"经济","ph":["liquidity crisis 流动性危机"]}
+{"w":"speculation","lv":"六级/考研","pos":"n.","cn":"投机;猜测","t":"经济","ph":["speculative bubbles 投机泡沫"]}
+{"w":"downturn","lv":"考研","pos":"n.","cn":"下滑;低迷","t":"经济","ph":["economic downturn 经济下滑"]}
+{"w":"stimulate","lv":"四级/六级","pos":"vt.","cn":"刺激;激发","t":"经济","ph":["stimulate consumption 刺激消费","stimulate demand 刺激需求"]}
+{"w":"stagnate","lv":"考研","pos":"vi.","cn":"停滞","t":"经济","ph":["stagnant growth 增长停滞","a sluggish economy 经济萧条"]}
+{"w":"allocate","lv":"六级","pos":"vt.","cn":"分配;拨出","t":"经济","ph":["allocate resources 分配资源","allocate funds 拨款"]}
+{"w":"incentive","lv":"六级","pos":"n.","cn":"激励;诱因","t":"经济","ph":["tax incentives 税收激励","an incentive to do sth 做某事的动力"]}
+{"w":"procurement","lv":"考研","pos":"n.","cn":"采购","t":"经济","ph":["public procurement 公共采购"]}
+{"w":"dividend","lv":"六级","pos":"n.","cn":"红利;股息;回报","t":"经济","ph":["pay dividends 带来回报"]}
+{"w":"saturation","lv":"考研","pos":"n.","cn":"饱和","t":"经济","ph":["market saturation 市场饱和","signs of saturation 饱和迹象"]}
+{"w":"disposable","lv":"六级","pos":"a.","cn":"可支配的;一次性的","t":"经济","ph":["disposable income 可支配收入","disposable products 一次性产品"]}
+{"w":"commodity","lv":"六级/考研","pos":"n.","cn":"商品;日用品","t":"经济","ph":["commodity prices 商品价格"]}
+{"w":"outsourcing","lv":"考研","pos":"n.","cn":"外包","t":"经济","ph":["outsource chip production 外包芯片生产"]}
+{"w":"headwind","lv":"考研","pos":"n.","cn":"逆风;阻力","t":"经济","ph":["despite global headwinds 尽管全球逆风"]}
+{"w":"emission","lv":"六级","pos":"n.","cn":"排放;排放物","t":"环境","ph":["carbon emissions 碳排放","net-zero emissions 净零排放"]}
+{"w":"renewable","lv":"四级/六级","pos":"a.","cn":"可再生的","t":"环境","ph":["renewable resources 可再生资源","develop renewable energy 发展可再生能源"]}
+{"w":"biodiversity","lv":"考研","pos":"n.","cn":"生物多样性","t":"环境","ph":["preserve biodiversity 保护生物多样性"]}
+{"w":"ecosystem","lv":"六级","pos":"n.","cn":"生态系统","t":"环境","ph":["a fragile ecosystem 脆弱的生态系统"]}
+{"w":"degradation","lv":"考研","pos":"n.","cn":"退化;恶化","t":"环境","ph":["environmental degradation 环境恶化","the degradation of air quality 空气质量恶化"]}
+{"w":"depletion","lv":"考研","pos":"n.","cn":"枯竭;耗尽","t":"环境","ph":["resource depletion 资源枯竭","the escalating crisis of resource depletion 资源枯竭危机加剧"]}
+{"w":"contamination","lv":"考研","pos":"n.","cn":"污染;玷污","t":"环境","ph":["water contamination 水污染"]}
+{"w":"pollutant","lv":"考研","pos":"n.","cn":"污染物","t":"环境","ph":["systemic drivers of pollution 污染的深层成因"]}
+{"w":"mitigate","lv":"六级/考研","pos":"vt.","cn":"缓解;减轻","t":"环境","ph":["mitigate the negative effects 减轻负面影响","mitigate the isolating effects 缓解孤立效应"]}
+{"w":"offset","lv":"六级/考研","pos":"vt.","cn":"抵消;弥补","t":"环境","ph":["offset carbon emissions 抵消碳排放","offset the cost 抵消成本"]}
+{"w":"conservation","lv":"六级","pos":"n.","cn":"保护;保存","t":"环境","ph":["wildlife conservation 野生动物保护","energy conservation 节能"]}
+{"w":"recyclable","lv":"四级","pos":"a.","cn":"可回收的","t":"环境","ph":["recyclable packaging 可回收包装"]}
+{"w":"biodegradable","lv":"考研","pos":"a.","cn":"可生物降解的","t":"环境","ph":["biodegradable plastics 生物降解塑料"]}
+{"w":"deforestation","lv":"考研","pos":"n.","cn":"森林砍伐","t":"环境","ph":["deforestation represents a major driver 森林砍伐是主要推手"]}
+{"w":"drought","lv":"六级","pos":"n.","cn":"干旱","t":"环境","ph":["prolonged drought 长期干旱"]}
+{"w":"habitat","lv":"六级","pos":"n.","cn":"栖息地","t":"环境","ph":["habitat loss 栖息地丧失"]}
+{"w":"extinction","lv":"六级","pos":"n.","cn":"灭绝","t":"环境","ph":["on the verge of extinction 濒临灭绝"]}
+{"w":"ecological","lv":"六级","pos":"a.","cn":"生态的","t":"环境","ph":["ecological collapse 生态崩溃","ecological conservation 生态保护"]}
+{"w":"resilience","lv":"六级/考研","pos":"n.","cn":"韧性;恢复力","t":"环境","ph":["build resilience 增强韧性","emotional resilience 心理韧性"],"syn":"toughness","conf":"resistance 阻力;抵抗"}
+{"w":"unsustainable","lv":"六级","pos":"a.","cn":"不可持续的","t":"环境","ph":["an unsustainable model 不可持续的模式"]}
+{"w":"litter","lv":"六级","pos":"vt./n.","cn":"乱扔;垃圾","t":"环境","ph":["casually litter garbage 随手扔垃圾","be swallowed up by rubbish 被垃圾吞没"]}
+{"w":"scarcity","lv":"考研","pos":"n.","cn":"稀缺;缺乏","t":"环境","ph":["water scarcity 水资源短缺"]}
+{"w":"irreversible","lv":"六级","pos":"a.","cn":"不可逆的","t":"环境","ph":["an irreversible trend 不可逆的趋势"]}
+{"w":"legislation","lv":"六级","pos":"n.","cn":"立法;法规","t":"法律","ph":["pass legislation 通过立法","security legislation 安全立法"]}
+{"w":"regulation","lv":"四级/六级","pos":"n.","cn":"规章;监管","t":"法律","ph":["tighten regulations 收紧监管","relax regulation 放松管制"]}
+{"w":"jurisdiction","lv":"考研","pos":"n.","cn":"司法管辖权;管辖范围","t":"法律","ph":["within the jurisdiction of 在……管辖范围内"]}
+{"w":"litigation","lv":"考研","pos":"n.","cn":"诉讼","t":"法律","ph":["file the lawsuit 提起诉讼","litigation costs 诉讼成本"]}
+{"w":"verdict","lv":"六级","pos":"n.","cn":"裁决;判决","t":"法律","ph":["reach a verdict 作出裁决"]}
+{"w":"plaintiff","lv":"考研","pos":"n.","cn":"原告","t":"法律","ph":["the plaintiff's claim 原告的主张"]}
+{"w":"defendant","lv":"考研","pos":"n.","cn":"被告","t":"法律","ph":["the defendant pleaded 被告申辩"]}
+{"w":"prosecution","lv":"考研","pos":"n.","cn":"起诉;控方","t":"法律","ph":["bring a prosecution 提起公诉"]}
+{"w":"penalty","lv":"四级/六级","pos":"n.","cn":"处罚;罚金","t":"法律","ph":["legal penalty 法律处罚","impose penalties 处以处罚"]}
+{"w":"enforcement","lv":"六级","pos":"n.","cn":"执行;执法","t":"法律","ph":["law enforcement 执法","well-enforced 执行到位的"]}
+{"w":"compliance","lv":"六级/考研","pos":"n.","cn":"合规;遵从","t":"法律","ph":["compliance troubles 合规问题","in compliance with 依照"]}
+{"w":"transparency","lv":"六级","pos":"n.","cn":"透明度","t":"法律","ph":["market transparency 市场透明度"]}
+{"w":"accountability","lv":"考研","pos":"n.","cn":"问责;责任制","t":"法律","ph":["hold sb accountable 追究某人责任"]}
+{"w":"governance","lv":"考研","pos":"n.","cn":"治理","t":"法律","ph":["corporate governance 公司治理","feeble governance 薄弱的治理"]}
+{"w":"mandate","lv":"考研","pos":"n./vt.","cn":"授权;强制要求","t":"法律","ph":["a clear mandate 明确授权"]}
+{"w":"amendment","lv":"六级","pos":"n.","cn":"修正案;修改","t":"法律","ph":["constitutional amendment 宪法修正案"]}
+{"w":"infringement","lv":"考研","pos":"n.","cn":"侵权;违反","t":"法律","ph":["copyright infringement 版权侵权"]}
+{"w":"impartial","lv":"六级","pos":"a.","cn":"公正的;不偏不倚的","t":"法律","ph":["an impartial judge 公正的法官"]}
+{"w":"escalate","lv":"六级","pos":"vt./vi.","cn":"升级;加剧","t":"法律","ph":["escalate a complaint 升级投诉","escalating crisis 不断升级的危机"]}
+{"w":"cognitive","lv":"六级","pos":"a.","cn":"认知的","t":"心理","ph":["cognitive engagement 认知投入","cognitive functions 认知功能"]}
+{"w":"intrinsic","lv":"六级/考研","pos":"a.","cn":"内在的;固有的","t":"心理","ph":["intrinsic motivation 内在动机","intrinsic worth 内在价值"]}
+{"w":"extrinsic","lv":"考研","pos":"a.","cn":"外在的","t":"心理","ph":["extrinsic rewards 外在奖励"]}
+{"w":"procrastination","lv":"考研","pos":"n.","cn":"拖延","t":"心理","ph":["overcome procrastination 克服拖延","be prone to procrastination 容易拖延"]}
+{"w":"self-esteem","lv":"六级","pos":"n.","cn":"自尊","t":"心理","ph":["boost self-esteem 提升自尊"]}
+{"w":"empathy","lv":"六级","pos":"n.","cn":"共情;同理心","t":"心理","ph":["show empathy for 对……有共情"]}
+{"w":"burnout","lv":"考研","pos":"n.","cn":"倦怠;精疲力竭","t":"心理","ph":["suffer from burnout 出现倦怠"]}
+{"w":"aptitude","lv":"考研","pos":"n.","cn":"天赋;资质","t":"心理","ph":["teach students in accordance with their aptitude 因材施教"]}
+{"w":"curriculum","lv":"六级","pos":"n.","cn":"课程体系（复 curricula）","t":"心理","ph":["the national curriculum 国家课程"]}
+{"w":"pedagogy","lv":"考研","pos":"n.","cn":"教学法;教育学","t":"心理","ph":["Confucian pedagogical traditions 儒家教育传统"]}
+{"w":"literacy","lv":"六级","pos":"n.","cn":"读写能力;素养","t":"心理","ph":["digital literacy 数字素养","a daunting hurdle to literacy 识字的巨大障碍"]}
+{"w":"mentor","lv":"六级","pos":"n.","cn":"导师;良师","t":"心理","ph":["under your mentorship 在您的指导下","invaluable mentorship 宝贵的指导"]}
+{"w":"metacognition","lv":"考研","pos":"n.","cn":"元认知","t":"心理","ph":["develop metacognition 发展元认知"]}
+{"w":"mindset","lv":"六级","pos":"n.","cn":"思维方式;心态","t":"心理","ph":["a growth mindset 成长型思维","a solutions-oriented mindset 以解决方案为导向的思维"]}
+{"w":"retention","lv":"六级","pos":"n.","cn":"记忆保持;保留","t":"心理","ph":["knowledge retention 知识保持","staff retention 员工留任"]}
+{"w":"articulate","lv":"六级/考研","pos":"vt./a.","cn":"清晰表达;口齿清楚的","t":"心理","ph":["articulate ideas eloquently 雄辩地表达观点"]}
+{"w":"distraction","lv":"六级","pos":"n.","cn":"分心;干扰","t":"心理","ph":["digital distraction 数字干扰","unnoticed amid their distraction 在分心中被忽略"]}
+{"w":"curiosity","lv":"四级/六级","pos":"n.","cn":"好奇心","t":"心理","ph":["intellectual curiosity 求知欲","spark their innate curiosity 激发天性的好奇"]}
+{"w":"perseverance","lv":"六级","pos":"n.","cn":"毅力;坚持","t":"心理","ph":["unwavering perseverance 坚定的毅力","turn perseverance into triumph 化坚持为胜利"]}
+{"w":"attainment","lv":"考研","pos":"n.","cn":"成就;达到","t":"心理","ph":["educational attainment 受教育程度"]}
+{"w":"discrepancy","lv":"考研","pos":"n.","cn":"差异;不一致","t":"心理","ph":["a discrepancy between 两者之间的差异"]}
+{"w":"barrier","lv":"四级/六级","pos":"n.","cn":"障碍;壁垒","t":"心理","ph":["overcome language barriers 克服语言障碍"]}
+{"w":"proficiency","lv":"六级","pos":"n.","cn":"熟练;精通","t":"心理","ph":["English proficiency 英语水平","practical proficiency 实践能力"]}
+{"w":"misinformation","lv":"考研","pos":"n.","cn":"错误信息","t":"媒体","ph":["the proliferation of misinformation 错误信息扩散"]}
+{"w":"sensationalism","lv":"考研","pos":"n.","cn":"耸人听闻的报道","t":"媒体","ph":["media sensationalism 媒体耸人听闻"]}
+{"w":"censorship","lv":"考研","pos":"n.","cn":"审查制度","t":"媒体","ph":["strict censorship 严格审查"]}
+{"w":"propaganda","lv":"六级","pos":"n.","cn":"宣传（常含贬义）","t":"媒体","ph":["political propaganda 政治宣传"]}
+{"w":"coverage","lv":"六级","pos":"n.","cn":"报道;覆盖","t":"媒体","ph":["media coverage 媒体报道","wide coverage 广泛覆盖"]}
+{"w":"credibility","lv":"考研","pos":"n.","cn":"可信度;信誉","t":"媒体","ph":["undermine one's credibility 损害信誉"]}
+{"w":"bias","lv":"六级","pos":"n./vt.","cn":"偏见;使有偏见","t":"媒体","ph":["bias against 对……有偏见","bias towards 偏爱"],"syn":"prejudice","conf":"biased 有偏见的"}
+{"w":"narrative","lv":"考研","pos":"n.","cn":"叙事;说法","t":"媒体","ph":["a ready-made narrative structure 现成的叙事结构","quiet quitting narratives 躺平话题"]}
+{"w":"viral","lv":"六级","pos":"a.","cn":"病毒式传播的","t":"媒体","ph":["go viral 疯传","viral hot zones 病毒高风险区"]}
+{"w":"publicity","lv":"六级","pos":"n.","cn":"宣传;曝光","t":"媒体","ph":["seek publicity 寻求曝光","widespread publicity 广泛报道"]}
+{"w":"anonymity","lv":"考研","pos":"n.","cn":"匿名;无名","t":"媒体","ph":["protect anonymity 保护匿名"]}
+{"w":"clickbait","lv":"考研","pos":"n.","cn":"标题党","t":"媒体","ph":["clickbait headlines 标题党标题"]}
+{"w":"mainstream","lv":"六级","pos":"a./n.","cn":"主流的;主流","t":"媒体","ph":["mainstream media 主流媒体"]}
+{"w":"editorial","lv":"六级","pos":"n./a.","cn":"社论;编辑的","t":"媒体","ph":["an editorial board 编辑委员会"]}
+{"w":"publicize","lv":"六级","pos":"vt.","cn":"宣传;公布","t":"媒体","ph":["much-publicized 被广泛报道的","underpublicized 宣传不足的"]}
+{"w":"headline","lv":"六级","pos":"n.","cn":"标题;头条","t":"媒体","ph":["nasty headlines 负面头条","make headlines 上头条"]}
+{"w":"outlet","lv":"六级","pos":"n.","cn":"媒体机构;直销店;出口","t":"媒体","ph":["news outlets 新闻机构","Gap outlets 盖普直销店"]}
+{"w":"profile","lv":"六级","pos":"n.","cn":"形象;简介;关注度","t":"媒体","ph":["high profile 高调的","a low profile 低调"]}
+{"w":"exposure","lv":"六级","pos":"n.","cn":"曝光;接触;暴露","t":"媒体","ph":["media exposure 媒体曝光","be exposed to 暴露于"]}
+{"w":"demographic","lv":"考研","pos":"a.","cn":"人口的;人口统计的","t":"社会","ph":["demographic change 人口结构变化"]}
+{"w":"urbanization","lv":"六级","pos":"n.","cn":"城市化","t":"社会","ph":["rapid urbanization 快速城市化"]}
+{"w":"migration","lv":"六级","pos":"n.","cn":"迁移;移民","t":"社会","ph":["rural-to-urban migration 农村向城市迁移"]}
+{"w":"inequality","lv":"六级","pos":"n.","cn":"不平等","t":"社会","ph":["income inequality 收入不平等","exacerbate existing inequalities 加剧既有不平等"]}
+{"w":"disparity","lv":"考研","pos":"n.","cn":"差距;悬殊","t":"社会","ph":["disparities in access 获取机会的不均"]}
+{"w":"marginalize","lv":"考研","pos":"vt.","cn":"使边缘化","t":"社会","ph":["marginalized groups 边缘群体"]}
+{"w":"discrimination","lv":"六级","pos":"n.","cn":"歧视","t":"社会","ph":["discrimination against 对……的歧视"]}
+{"w":"inclusion","lv":"六级","pos":"n.","cn":"包容;纳入","t":"社会","ph":["social inclusion 社会包容"]}
+{"w":"welfare","lv":"六级","pos":"n.","cn":"福利;福祉","t":"社会","ph":["expand welfare 扩大福利","animal welfare 动物福利"]}
+{"w":"household","lv":"六级","pos":"n.","cn":"家庭;一户","t":"社会","ph":["per 100 households 每百户","household devices 家用设备"]}
+{"w":"stereotype","lv":"六级","pos":"n.","cn":"刻板印象","t":"社会","ph":["perpetuate stereotypes 使刻板印象延续"]}
+{"w":"cohesion","lv":"考研","pos":"n.","cn":"凝聚力","t":"社会","ph":["social cohesion 社会凝聚力"]}
+{"w":"fragmentation","lv":"考研","pos":"n.","cn":"碎片化;分裂","t":"社会","ph":["societal fragmentation 社会分裂"]}
+{"w":"mobility","lv":"六级","pos":"n.","cn":"流动性;机动性","t":"社会","ph":["social mobility 社会流动"]}
+{"w":"autonomy","lv":"考研","pos":"n.","cn":"自主权;自治","t":"社会","ph":["individual autonomy 个人自主"]}
+{"w":"vulnerable","lv":"六级","pos":"a.","cn":"脆弱的;易受伤的","t":"社会","ph":["vulnerable groups 弱势群体","be vulnerable to 易受……影响"]}
+{"w":"civic","lv":"考研","pos":"a.","cn":"公民的;市政的","t":"社会","ph":["civic awareness 公民意识"]}
+{"w":"norm","lv":"六级","pos":"n.","cn":"规范;常态","t":"社会","ph":["social norms 社会规范"]}
+{"w":"chronic","lv":"六级","pos":"a.","cn":"慢性的;长期的","t":"健康","ph":["chronic disease 慢性病","chronic shortage 长期短缺"]}
+{"w":"immunity","lv":"考研","pos":"n.","cn":"免疫力;豁免","t":"健康","ph":["build immunity 建立免疫"]}
+{"w":"vaccine","lv":"六级","pos":"n.","cn":"疫苗","t":"健康","ph":["develop a vaccine 研发疫苗"]}
+{"w":"obesity","lv":"考研","pos":"n.","cn":"肥胖","t":"健康","ph":["childhood obesity 儿童肥胖"]}
+{"w":"sedentary","lv":"考研","pos":"a.","cn":"久坐的","t":"健康","ph":["sedentary lifestyles 久坐的生活方式"]}
+{"w":"nutrition","lv":"六级","pos":"n.","cn":"营养","t":"健康","ph":["under-nutrition 营养不良"]}
+{"w":"deficiency","lv":"考研","pos":"n.","cn":"缺乏;不足","t":"健康","ph":["nutrient deficiency 营养缺乏"]}
+{"w":"therapy","lv":"六级","pos":"n.","cn":"治疗;疗法","t":"健康","ph":["systematic therapy 系统性疗法"]}
+{"w":"diagnose","lv":"六级","pos":"vt.","cn":"诊断","t":"健康","ph":["be diagnosed with 被诊断为"]}
+{"w":"symptom","lv":"六级","pos":"n.","cn":"症状;征兆","t":"健康","ph":["relieve symptoms 缓解症状"]}
+{"w":"epidemic","lv":"六级","pos":"n.","cn":"流行病","t":"健康","ph":["an obesity epidemic 肥胖流行"]}
+{"w":"hygiene","lv":"六级","pos":"n.","cn":"卫生","t":"健康","ph":["personal hygiene 个人卫生"]}
+{"w":"rehabilitation","lv":"考研","pos":"n.","cn":"康复;改造","t":"健康","ph":["rehabilitation programs 康复项目"]}
+{"w":"intervention","lv":"六级","pos":"n.","cn":"干预","t":"健康","ph":["early intervention 早期干预"]}
+{"w":"fatigue","lv":"六级","pos":"n.","cn":"疲劳","t":"健康","ph":["prevent fatigue 防止疲劳"]}
+{"w":"alleviate","lv":"六级/考研","pos":"vt.","cn":"减轻;缓解","t":"健康","ph":["alleviate stress 缓解压力","alleviate poverty 减轻贫困"]}
+{"w":"exacerbate","lv":"六级/考研","pos":"vt.","cn":"使加剧;使恶化","t":"动词","ph":["exacerbate inequality 加剧不平等","exacerbate the problem 使问题恶化"]}
+{"w":"undermine","lv":"六级/考研","pos":"vt.","cn":"削弱;暗中破坏","t":"动词","ph":["undermine credibility 损害信誉","undermine potential 削弱潜力"]}
+{"w":"foster","lv":"六级","pos":"vt.","cn":"培养;促进","t":"动词","ph":["foster curiosity 培养好奇心","foster a sound environment 营造良好环境"]}
+{"w":"facilitate","lv":"六级","pos":"vt.","cn":"促进;使便利","t":"动词","ph":["facilitate communication 促进沟通","facilitate effective learning 促进有效学习"]}
+{"w":"hinder","lv":"六级","pos":"vt.","cn":"阻碍","t":"动词","ph":["hinder equitable access 阻碍公平获得","hinder long-term development 阻碍长期发展"]}
+{"w":"impede","lv":"考研","pos":"vt.","cn":"妨碍;阻碍","t":"动词","ph":["impede sustained growth 妨碍持续增长"]}
+{"w":"constrain","lv":"考研","pos":"vt.","cn":"限制;约束","t":"动词","ph":["be constrained by 受……制约"]}
+{"w":"erode","lv":"六级/考研","pos":"vt.","cn":"侵蚀;逐渐削弱","t":"动词","ph":["erode authentic connection 侵蚀真实联系","erode confidence 削弱信心"]}
+{"w":"perpetuate","lv":"考研","pos":"vt.","cn":"使持续;使永存","t":"动词","ph":["perpetuate this behavior 使这种行为延续"]}
+{"w":"diminish","lv":"六级","pos":"vt./vi.","cn":"减少;削弱","t":"动词","ph":["diminish our capacity 削弱我们的能力"]}
+{"w":"compromise","lv":"六级","pos":"vt./n.","cn":"损害;妥协","t":"动词","ph":["compromise quality 损害质量","reach a compromise 达成妥协"]}
+{"w":"leverage","lv":"考研","pos":"vt./n.","cn":"利用;杠杆","t":"动词","ph":["leverage technology 利用技术","leverage the expertise 借用专业能力"]}
+{"w":"entail","lv":"考研","pos":"vt.","cn":"需要;牵涉","t":"动词","ph":["entail considerable costs 需要相当成本"]}
+{"w":"necessitate","lv":"考研","pos":"vt.","cn":"使成为必需","t":"动词","ph":["necessitate the collection of data 需要收集数据"]}
+{"w":"render","lv":"六级/考研","pos":"vt.","cn":"使成为;使变得","t":"动词","ph":["render sb incapable of 使某人无法","render us obsolete 使我们被淘汰"]}
+{"w":"prompt","lv":"四级/六级","pos":"vt.","cn":"促使;引起","t":"动词","ph":["prompt sb to do sth 促使某人做某事","prompt reflection 引发反思"]}
+{"w":"trigger","lv":"六级","pos":"vt.","cn":"引发;触发","t":"动词","ph":["trigger debate 引发争论"]}
+{"w":"spur","lv":"六级","pos":"vt.","cn":"刺激;激励","t":"动词","ph":["spur economic growth 刺激经济增长","spur us to look for a silver lining 促使我们寻找希望"]}
+{"w":"curb","lv":"六级","pos":"vt.","cn":"抑制;控制","t":"动词","ph":["curb inflation 抑制通胀"]}
+{"w":"tackle","lv":"六级","pos":"vt.","cn":"应对;处理","t":"动词","ph":["tackle the challenge 应对挑战","tackle this issue effectively 有效解决此问题"]}
+{"w":"navigate","lv":"六级","pos":"vt.","cn":"应对;穿行于","t":"动词","ph":["navigate challenges 应对挑战","navigate an intricate landscape 在复杂局面中前行"]}
+{"w":"outweigh","lv":"六级","pos":"vt.","cn":"超过;比……重要","t":"动词","ph":["outweigh the drawbacks 超过缺点"]}
+{"w":"reverse","lv":"六级","pos":"vt.","cn":"扭转;颠倒","t":"动词","ph":["reverse the trend 扭转趋势"]}
+{"w":"reinforce","lv":"六级","pos":"vt.","cn":"强化;加固","t":"动词","ph":["reinforce the foundation 加固基础"]}
+{"w":"consolidate","lv":"六级","pos":"vt.","cn":"巩固;合并","t":"动词","ph":["consolidate the improvement 巩固改善"]}
+{"w":"attain","lv":"六级","pos":"vt.","cn":"达到;获得","t":"动词","ph":["attain goals 达成目标","attain truly fulfilling achievements 取得真正有成就感的成果"]}
+{"w":"undertake","lv":"六级","pos":"vt.","cn":"承担;着手","t":"动词","ph":["undertake research 开展研究"]}
+{"w":"oversee","lv":"考研","pos":"vt.","cn":"监督;监管","t":"动词","ph":["oversee the implementation 监督实施"]}
+{"w":"streamline","lv":"考研","pos":"vt.","cn":"简化;使高效","t":"动词","ph":["streamline the process 简化流程"]}
+{"w":"diversify","lv":"六级","pos":"vt./vi.","cn":"使多样化","t":"动词","ph":["diversify the economy 使经济多元化"]}
+{"w":"imperative","lv":"六级/考研","pos":"a.","cn":"迫切的;必要的","t":"形容词","ph":["it is imperative to do sth 有必要做某事","an imperative of 必须做的事"]}
+{"w":"indispensable","lv":"六级","pos":"a.","cn":"不可或缺的","t":"形容词","ph":["indispensable to effective coordination 对有效协调不可或缺"]}
+{"w":"inevitable","lv":"四级/六级","pos":"a.","cn":"不可避免的","t":"形容词","ph":["an inevitable result 必然结果"]}
+{"w":"detrimental","lv":"六级/考研","pos":"a.","cn":"有害的","t":"形容词","ph":["detrimental to health 对健康有害","potentially detrimental consequences 潜在的危害后果"]}
+{"w":"adverse","lv":"六级","pos":"a.","cn":"不利的;相反的","t":"形容词","ph":["adverse effects 不利影响","in adverse situations 在逆境中"]}
+{"w":"conducive","lv":"考研","pos":"a.","cn":"有助于……的","t":"形容词","ph":["conducive to learning 有助于学习"]}
+{"w":"feasible","lv":"六级","pos":"a.","cn":"可行的","t":"形容词","ph":["feasible solutions 可行的方案"]}
+{"w":"viable","lv":"六级","pos":"a.","cn":"可行的;能存活的","t":"形容词","ph":["viable options 可行的选择","viable solutions 可行方案"]}
+{"w":"substantial","lv":"六级","pos":"a.","cn":"大量的;实质的","t":"形容词","ph":["a substantial surge 大幅增长","a substantial proportion 相当比例"]}
+{"w":"considerable","lv":"六级","pos":"a.","cn":"相当大的","t":"形容词","ph":["considerable demands on our time 对时间的大量占用","viewpoints vary considerably 观点差异很大"]}
+{"w":"marginal","lv":"考研","pos":"a.","cn":"轻微的;边缘的","t":"形容词","ph":["marginal changes 微小变化","marginalized groups 边缘群体"]}
+{"w":"negligible","lv":"六级","pos":"a.","cn":"可忽略的","t":"形容词","ph":["a negligible effect 可忽略的影响"]}
+{"w":"profound","lv":"六级","pos":"a.","cn":"深远的;深刻的","t":"形容词","ph":["a profound influence 深远影响","profoundly persuasive 极具说服力"]}
+{"w":"far-reaching","lv":"六级","pos":"a.","cn":"影响深远的","t":"形容词","ph":["far-reaching implications 深远影响"]}
+{"w":"resilient","lv":"六级","pos":"a.","cn":"有韧性的;能恢复的","t":"形容词","ph":["a resilient economy 有韧性的经济"]}
+{"w":"intricate","lv":"六级","pos":"a.","cn":"复杂精细的","t":"形容词","ph":["an intricate landscape 复杂的局面"]}
+{"w":"daunting","lv":"六级","pos":"a.","cn":"令人畏难的","t":"形容词","ph":["daunting tasks 艰巨的任务","a daunting hurdle 巨大障碍"]}
+{"w":"arduous","lv":"考研","pos":"a.","cn":"艰巨的;费力的","t":"形容词","ph":["arduous but transformative 艰辛但有蜕变性的"]}
+{"w":"rewarding","lv":"六级","pos":"a.","cn":"有回报的;值得的","t":"形容词","ph":["challenging but rewarding 有挑战但有收获","a rewarding experience 有价值的经历"]}
+{"w":"lucrative","lv":"考研","pos":"a.","cn":"赚钱的;获利丰厚的","t":"形容词","ph":["a lucrative business 赚钱的生意"]}
+{"w":"prudent","lv":"六级","pos":"a.","cn":"审慎的;精明的","t":"形容词","ph":["a prudent decision 审慎的决定"]}
+{"w":"pragmatic","lv":"六级","pos":"a.","cn":"务实的","t":"形容词","ph":["balancing ambition with pragmatism 平衡雄心与务实"]}
+{"w":"pervasive","lv":"考研","pos":"a.","cn":"普遍的;弥漫的","t":"形容词","ph":["a pervasive phenomenon 普遍现象","this pervasive sense of urgency 这种普遍的紧迫感"]}
+{"w":"unprecedented","lv":"六级","pos":"a.","cn":"前所未有的","t":"形容词","ph":["unprecedented opportunities 前所未有的机遇"]}
+{"w":"unparalleled","lv":"考研","pos":"a.","cn":"无与伦比的","t":"形容词","ph":["unparalleled convenience 无与伦比的便利"]}
+{"w":"striking","lv":"六级","pos":"a.","cn":"显著的;惊人的","t":"形容词","ph":["a striking contrast 鲜明对比","striking decline 显著下降"]}
+{"w":"pronounced","lv":"考研","pos":"a.","cn":"明显的;显著的","t":"形容词","ph":["a pronounced tendency 明显的倾向","a pronounced sense of responsibility 强烈的责任感"]}
+{"w":"acute","lv":"六级","pos":"a.","cn":"严重的;敏锐的;急性的","t":"形容词","ph":["an acute shortage 严重短缺","acute awareness 敏锐的意识"]}
+{"w":"adapt","lv":"四级","pos":"vt./vi.","cn":"适应;改编","t":"辨析","ph":["adapt to change 适应变化","be adapted from 改编自"],"conf":"adopt 采用/收养；adept 熟练的"}
+{"w":"adopt","lv":"四级","pos":"vt.","cn":"采用;收养","t":"辨析","ph":["adopt a policy 采纳政策","adopt a child 收养孩子"],"conf":"adapt 适应/改编；adept 熟练的"}
+{"w":"principal","lv":"四级","pos":"a./n.","cn":"主要的;校长;本金","t":"辨析","ph":["the principal reason 主要原因"],"conf":"principle 原则/原理"}
+{"w":"principle","lv":"四级","pos":"n.","cn":"原则;原理","t":"辨析","ph":["in principle 原则上","a matter of principle 原则问题"],"conf":"principal 主要的/校长"}
+{"w":"complement","lv":"六级","pos":"vt./n.","cn":"补充;补足物","t":"辨析","ph":["complement traditional methods 补充传统方法"],"conf":"compliment 赞美"}
+{"w":"effect","lv":"四级","pos":"n./vt.","cn":"影响;效果;实现","t":"辨析","ph":["have an effect on 对……有影响","in effect 实际上"],"conf":"affect 动词“影响”"}
+{"w":"imply","lv":"六级","pos":"vt.","cn":"暗示;意味着","t":"辨析","ph":["as the caption implies 正如标题所暗示","imply a shift toward 意味着向……转变"],"conf":"infer 推断（读者做的动作）"}
+{"w":"infer","lv":"六级","pos":"vt.","cn":"推断","t":"辨析","ph":["we can infer that 我们可以推断"],"conf":"imply 暗示（作者做的动作）"}
+{"w":"raise","lv":"四级","pos":"vt.","cn":"举起;提高;筹集","t":"辨析","ph":["raise awareness 提高意识","raise funds 筹集资金"],"conf":"rise 自身上升（不及物）；arise 出现/产生"}
+{"w":"arise","lv":"六级","pos":"vi.","cn":"出现;产生","t":"辨析","ph":["problems arise 问题出现","arise from 由……引起"],"conf":"rise 上升；raise 举起"}
+{"w":"consist","lv":"四级","pos":"vi.","cn":"组成;在于","t":"辨析","ph":["consist of 由……组成","consist in 在于"],"conf":"compose 组成（be composed of）"}
+{"w":"preserve","lv":"四级","pos":"vt.","cn":"保存;保护（不使变质）","t":"辨析","ph":["preserve cultural heritage 保护文化遗产","well-preserved 保存完好的"],"conf":"reserve 预订/保留；conserve 节约/保护资源"}
+{"w":"reserve","lv":"四级","pos":"vt./n.","cn":"预订;保留;储备","t":"辨析","ph":["reserve the right 保留权利","nature reserve 自然保护区"],"conf":"preserve 保存；conserve 节约"}
+{"w":"conserve","lv":"六级","pos":"vt.","cn":"节约;保护（资源能源）","t":"辨析","ph":["conserve energy 节约能源"],"conf":"preserve 保存不使变质；reserve 预订/保留"}
+{"w":"economic","lv":"四级","pos":"a.","cn":"经济的（宏观）","t":"辨析","ph":["economic growth 经济增长"],"conf":"economical 省钱实惠的"}
+{"w":"economical","lv":"六级","pos":"a.","cn":"经济实惠的;节约的","t":"辨析","ph":["an economical car 省油的车"],"conf":"economic 经济的（宏观）"}
+{"w":"historic","lv":"六级","pos":"a.","cn":"有历史意义的","t":"辨析","ph":["a historic event 历史性事件"],"conf":"historical 与历史有关的"}
+{"w":"historical","lv":"四级","pos":"a.","cn":"历史的;与历史有关的","t":"辨析","ph":["historical sites 历史遗迹","historical impact 历史影响"],"conf":"historic 有历史意义的"}
+{"w":"sensible","lv":"四级","pos":"a.","cn":"明智的;合理的","t":"辨析","ph":["a sensible choice 明智的选择"],"conf":"sensitive 敏感的"}
+{"w":"sensitive","lv":"四级","pos":"a.","cn":"敏感的;体贴的","t":"辨析","ph":["be sensitive to 对……敏感"],"conf":"sensible 明智的"}
+{"w":"respectful","lv":"六级","pos":"a.","cn":"恭敬的;尊重的","t":"辨析","ph":["be respectful of 尊重"],"conf":"respectable 体面的；respective 各自的"}
+{"w":"respectable","lv":"六级","pos":"a.","cn":"体面的;值得尊敬的","t":"辨析","ph":["a respectable family 体面的家庭"],"conf":"respectful 恭敬的；respective 各自的"}
+{"w":"respective","lv":"六级","pos":"a.","cn":"各自的","t":"辨析","ph":["their respective fields 各自领域"],"conf":"respectful 恭敬的；respectable 体面的"}
+{"w":"assure","lv":"六级","pos":"vt.","cn":"向某人保证","t":"辨析","ph":["assure sb of sth 向某人保证"],"conf":"ensure 确保某事；insure 给…保险"}
+{"w":"ensure","lv":"四级","pos":"vt.","cn":"确保","t":"辨析","ph":["ensure its implementation 确保实施","ensure a safe experience 确保安全体验"],"conf":"assure 向人保证；insure 投保"}
+{"w":"distinct","lv":"六级","pos":"a.","cn":"明显的;截然不同的","t":"辨析","ph":["two distinct attitudes 两种截然不同的态度","distinct from 与……不同"],"conf":"distinctive 独特的/有辨识度的"}
+{"w":"distinctive","lv":"六级","pos":"a.","cn":"独特的;有特色的","t":"辨析","ph":["distinctive architecture 特色建筑"],"conf":"distinct 明显的/不同的"}
+{"w":"credible","lv":"六级","pos":"a.","cn":"可信的","t":"辨析","ph":["a credible source 可信来源"],"conf":"credulous 轻信的；creditable 值得称赞的"}
+{"w":"alternative","lv":"四级","pos":"n./a.","cn":"替代方案;可供选择的","t":"辨析","ph":["viable alternatives 可行的替代方案"],"conf":"alternate 交替的/轮流"}
+{"w":"stationary","lv":"六级","pos":"a.","cn":"静止的;固定的","t":"辨析","ph":["remain stationary 保持静止"],"conf":"stationery 文具"}
+{"w":"amount","lv":"四级","pos":"n.","cn":"数量（不可数）","t":"辨析","ph":["a large amount of money 大量金钱"],"conf":"number 数目（可数）"}
+{"w":"number","lv":"四级","pos":"n.","cn":"数目（可数）","t":"辨析","ph":["a number of students 一些学生","an impressive number 惊人的数量"],"conf":"amount 数量（不可数）"}
+{"w":"commonplace","lv":"考研","pos":"a.","cn":"司空见惯的","t":"形容词","ph":["a scenario both commonplace and concerning 既常见又令人担忧的情景"]}
+{"w":"perceive","lv":"六级","pos":"vt.","cn":"察觉;视为","t":"动词","ph":["perceive as 视为","perceive when a break is needed 察觉何时需要休息"]}
+{"w":"convey","lv":"六级","pos":"vt.","cn":"传达;运送","t":"动词","ph":["convey the message that 传达……信息"]}
+{"w":"illustrate","lv":"四级","pos":"vt.","cn":"说明;阐明;举例","t":"动词","ph":["as the chart vividly illustrates 正如图表清晰显示","illustrate the point 说明这一点"]}
+{"w":"depict","lv":"六级","pos":"vt.","cn":"描绘;描述","t":"动词","ph":["vividly depicts a scenario 生动描绘一个情景"]}
+{"w":"underscore","lv":"考研","pos":"vt.","cn":"强调;凸显","t":"动词","ph":["these data underscore a tendency 这些数据凸显一种倾向"]}
+{"w":"highlight","lv":"四级","pos":"vt.","cn":"突出;强调","t":"动词","ph":["highlight the key objectives 突出主要目标"]}

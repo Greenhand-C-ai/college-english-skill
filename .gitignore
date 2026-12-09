@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 中间产物：扫描页图片与逐页转录原文体积大、且含原书内容，不入库
+ocr/
+pages/
+extract/
+*.pdf
+
+# 本地虚拟环境
+.venv/
+venv/
